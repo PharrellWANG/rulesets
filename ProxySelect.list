@@ -23,4 +23,4 @@ PROCESS-NAME,Visual Studio Code
 PROCESS-NAME,/User/local/bin/code
 PROCESS-NAME,Mimestream*
 PROCESS-NAME,Notion*
-PROCESS-NAME,Firefox*
+#PROCESS-NAME,Firefox*
