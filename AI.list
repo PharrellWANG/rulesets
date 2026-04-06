@@ -1,176 +1,162 @@
 # Merged AI Rules (ChatGPT, Perplexity, AiClient)
-#
-# --- From ChatGPT.list ---
-# ChatGPT and AI rules
-PROCESS-NAME,Claude
-PROCESS-NAME,Claude Helper
-PROCESS-NAME,Claude *
-PROCESS-NAME,ChatGPT*
-DOMAIN-KEYWORD,iproyal
-DOMAIN-KEYWORD,airwallex
-PROCESS-NAME,Airwallex
-DOMAIN-KEYWORD,recaptcha
-
-DOMAIN-SUFFIX,oaiusercontent.com
-DOMAIN-SUFFIX,oaistatic.com
-
-# 
 # Google Gemini, Google Antigravity
+# Sukka's Ruleset - AIGC Domains
+# GitHub: https://github.com/SukkaW/Surge
 
-PROCESS-NAME,Antigravity
-PROCESS-NAME,com.google.antigravity
-
-PROCESS-NAME,Antigravity Helper (Plugin)
-PROCESS-NAME,"Antigravity Helper (Plugin)"
-PROCESS-NAME,com.google.antigravity.helper
-
-PROCESS-NAME,"/Applications/Antigravity.app/Contents/MacOS/Electron"
-PROCESS-NAME,"/Applications/Antigravity.app/Contents/Frameworks/Antigravity Helper.app/Contents/MacOS/Antigravity Helper"
-PROCESS-NAME,"/Applications/Antigravity.app/Contents/Frameworks/Antigravity Helper (GPU).app/Contents/MacOS/Antigravity Helper (GPU)"
-PROCESS-NAME,"/Applications/Antigravity.app/Contents/Frameworks/Antigravity Helper (Plugin).app/Contents/MacOS/Antigravity Helper (Plugin)"
-PROCESS-NAME,"/Applications/Antigravity.app/Contents/Frameworks/Antigravity Helper (Renderer).app/Contents/MacOS/Antigravity Helper (Renderer)"
-
-PROCESS-NAME,language_server_macos_arm
-
-DOMAIN,gemini.google
-DOMAIN-SUFFIX,gstatic.com
-DOMAIN-SUFFIX,googleapis.com
-DOMAIN-SUFFIX,googleusercontent.com
-DOMAIN-KEYWORD,googleusercontent
-
+# =========================================
+# Exact Rules
+# =========================================
+DOMAIN,7h1s_rul35et_i5_mad3_by_5ukk4w-ruleset.skk.moe
+DOMAIN,ai.google.dev
+DOMAIN,aida.googleapis.com
+DOMAIN,aisandbox-pa.googleapis.com
+DOMAIN,alkalicore-pa.clients6.google.com
+DOMAIN,ampcode.com
 DOMAIN,antigravity-auto-updater-974169037036.us-central1.run.app
-DOMAIN-SUFFIX,us-central1.run.app
+DOMAIN,antigravity-unleash.goog
+DOMAIN,antigravity-unleash.google
+DOMAIN,antigravity.goog
+DOMAIN,antigravity.google
+DOMAIN,api.github.com
+DOMAIN,api.jetbrains.ai
+DOMAIN,apple-relay.apple.com
+DOMAIN,apple-relay.cloudflare.com
+DOMAIN,apple-relay.fastly-edge.com
+DOMAIN,cdn.usefathom.com
+DOMAIN,challenges.cloudflare.com
+DOMAIN,cp2.cloudflare.com
+DOMAIN,cp4.cloudflare.com
+DOMAIN,daily-cloudcode-pa.sandbox.googleapis.com
+DOMAIN,default.exp-tas.com
 DOMAIN,edgedl.me.gvt1.com
 DOMAIN,edgedl.me.gvt2.com
 DOMAIN,edgedl.me.gvt3.com
-DOMAIN,antigravity.google
-DOMAIN,antigravity.goog
-DOMAIN-KEYWORD,antigravity
-DOMAIN-SUFFIX,corp.goog
-DOMAIN,ampcode.com
-DOMAIN,default.exp-tas.com
-DOMAIN-SUFFIX,ampcode.com
-DOMAIN,antigravity-unleash.goog
-DOMAIN-SUFFIX,antigravity-unleash.goog
-DOMAIN,antigravity-unleash.google
-DOMAIN,daily-cloudcode-pa.sandbox.googleapis.com
-DOMAIN-SUFFIX,*.sandbox.googleapis.com
-DOMAIN-KEYWORD,antigravity-unleash
+DOMAIN,gateway.ai.cloudflare.com
+DOMAIN,gemini.google
+DOMAIN,guzzoni.apple.com
+DOMAIN,jules.google.com
+DOMAIN,openaiapi-site.azureedge.net
 DOMAIN,pkief.gallerycdn.vsassets.io
+DOMAIN,proxy.individual.githubcopilot.com
+DOMAIN,robinfrontend-pa.googleapis.com
+DOMAIN,www.googletagmanager.com
+PROCESS-NAME,"/Applications/Antigravity.app/Contents/Frameworks/Antigravity Helper (GPU).app/Contents/MacOS/Antigravity Helper (GPU)"
+PROCESS-NAME,"/Applications/Antigravity.app/Contents/Frameworks/Antigravity Helper (Plugin).app/Contents/MacOS/Antigravity Helper (Plugin)"
+PROCESS-NAME,"/Applications/Antigravity.app/Contents/Frameworks/Antigravity Helper (Renderer).app/Contents/MacOS/Antigravity Helper (Renderer)"
+PROCESS-NAME,"/Applications/Antigravity.app/Contents/Frameworks/Antigravity Helper.app/Contents/MacOS/Antigravity Helper"
+PROCESS-NAME,"/Applications/Antigravity.app/Contents/MacOS/Electron"
+PROCESS-NAME,"/Applications/Cursor.app/Contents/Frameworks/Cursor Helper (Plugin).app/Contents/MacOS/Cursor Helper (Plugin)"
+PROCESS-NAME,"Antigravity Helper (Plugin)"
+PROCESS-NAME,*Cursor*
+PROCESS-NAME,*cursor*
+PROCESS-NAME,Airwallex
+PROCESS-NAME,Antigravity
+PROCESS-NAME,Antigravity Helper (Plugin)
+PROCESS-NAME,BoltAI
+PROCESS-NAME,ChatGPT*
+PROCESS-NAME,Claude
+PROCESS-NAME,Claude *
+PROCESS-NAME,Claude Helper
+PROCESS-NAME,Perplexity
+PROCESS-NAME,com.google.antigravity
+PROCESS-NAME,com.google.antigravity.helper
+PROCESS-NAME,language_server_macos_arm
+PROCESS-NAME,superwhisper
 
-DOMAIN-SUFFIX,google.com
+# =========================================
+# Suffix Rules
+# =========================================
+DOMAIN-SUFFIX,*.sandbox.googleapis.com
+DOMAIN-SUFFIX,ai.com
+DOMAIN-SUFFIX,aistudio.google.com
+DOMAIN-SUFFIX,ampcode.com
+DOMAIN-SUFFIX,anthropic.com
+DOMAIN-SUFFIX,antigravity-unleash.goog
+DOMAIN-SUFFIX,auth0.com
+DOMAIN-SUFFIX,auth0.openai.com
+DOMAIN-SUFFIX,azureedge.net
+DOMAIN-SUFFIX,bard.google.com
+DOMAIN-SUFFIX,challenges.cloudflare.com
+DOMAIN-SUFFIX,chat.com
+DOMAIN-SUFFIX,chat.openai.com
+DOMAIN-SUFFIX,chatgpt.com
+DOMAIN-SUFFIX,claude.ai
+DOMAIN-SUFFIX,claudeusercontent.com
+DOMAIN-SUFFIX,client-api.arkoselabs.com
+DOMAIN-SUFFIX,clipdrop.co
+DOMAIN-SUFFIX,cloudcode-pa.googleapis.com
+DOMAIN-SUFFIX,corp.goog
+DOMAIN-SUFFIX,cursor.sh
+DOMAIN-SUFFIX,deepmind.com
+DOMAIN-SUFFIX,deepmind.google
+DOMAIN-SUFFIX,dify.ai
+DOMAIN-SUFFIX,events.statsigapi.net
+DOMAIN-SUFFIX,featuregates.org
+DOMAIN-SUFFIX,forefront.ai
+DOMAIN-SUFFIX,geller-pa.googleapis.com
+DOMAIN-SUFFIX,gemini.google
+DOMAIN-SUFFIX,gemini.google.com
+DOMAIN-SUFFIX,generativeai.google
+DOMAIN-SUFFIX,generativelanguage.googleapis.com
+DOMAIN-SUFFIX,githubcopilot.com
 DOMAIN-SUFFIX,google.cn
 DOMAIN-SUFFIX,google.co.jp
 DOMAIN-SUFFIX,google.co.uk
+DOMAIN-SUFFIX,google.com
 DOMAIN-SUFFIX,google.de
-DOMAIN-SUFFIX,visualstudio.com
-DOMAIN,challenges.cloudflare.com
-DOMAIN,www.googletagmanager.com
-DOMAIN,proxy.individual.githubcopilot.com
-DOMAIN-SUFFIX,githubcopilot.com
-DOMAIN-SUFFIX,vscode-cdn.net
-DOMAIN-SUFFIX,pkief.gallerycdn.azure.cn
-
-# NAME: Claude
-# AUTHOR: arcthur
-# UPDATED: 2023-07-12
-# DOMAIN: 1
-# DOMAIN-KEYWORD: 2
-# DOMAIN-SUFFIX: 3
-# TOTAL: 6
-
-DOMAIN,cdn.usefathom.com
-DOMAIN-KEYWORD,stripe
-DOMAIN-SUFFIX,honeycomb.io
-DOMAIN-KEYWORD,honeycomb
-DOMAIN-KEYWORD,facebook
 DOMAIN-SUFFIX,googleapis.com
-DOMAIN-KEYWORD,googleapis
-DOMAIN-SUFFIX,claude.ai
-DOMAIN-KEYWORD,claude
-DOMAIN-SUFFIX,anthropic.com
-DOMAIN-KEYWORD,anthropic
-DOMAIN-KEYWORD,intercom
+DOMAIN-SUFFIX,googleusercontent.com
+DOMAIN-SUFFIX,grok.com
+DOMAIN-SUFFIX,groq.com
+DOMAIN-SUFFIX,gstatic.com
+DOMAIN-SUFFIX,honeycomb.io
+DOMAIN-SUFFIX,identrust.com
 DOMAIN-SUFFIX,intercom.io
 DOMAIN-SUFFIX,intercomcdn.com
-
-#########################################
-# Sukka's Ruleset - AIGC Domains
-# Last Updated: 2025-11-03T15:03:47.450Z
-# Size: 50
-# License: AGPL 3.0
-# Homepage: https://ruleset.skk.moe
-# GitHub: https://github.com/SukkaW/Surge
-#
-# This file contains domains of OpenAI, Claude.
-#########################################
-DOMAIN,7h1s_rul35et_i5_mad3_by_5ukk4w-ruleset.skk.moe
-DOMAIN-SUFFIX,generativeai.google
-DOMAIN-SUFFIX,notebooklm.google
-DOMAIN-SUFFIX,deepmind.google
-DOMAIN-SUFFIX,gemini.google
-DOMAIN,ai.google.dev
-DOMAIN,apple-relay.fastly-edge.com
-DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com
-DOMAIN-SUFFIX,generativelanguage.googleapis.com
-DOMAIN,robinfrontend-pa.googleapis.com
-DOMAIN-SUFFIX,cloudcode-pa.googleapis.com
-DOMAIN,aisandbox-pa.googleapis.com
-DOMAIN-SUFFIX,geller-pa.googleapis.com
-DOMAIN,aida.googleapis.com
-DOMAIN,apple-relay.cloudflare.com
-DOMAIN,cp4.cloudflare.com
-DOMAIN,cp2.cloudflare.com
-DOMAIN,gateway.ai.cloudflare.com
-DOMAIN-SUFFIX,oaistatic.com
-DOMAIN-SUFFIX,anthropic.com
-DOMAIN-SUFFIX,deepmind.com
-DOMAIN-SUFFIX,chatgpt.com
-DOMAIN-SUFFIX,notebooklm.google.com
+DOMAIN-SUFFIX,invoice.stripe.com
+DOMAIN-SUFFIX,jasper.ai
+DOMAIN-SUFFIX,launchdarkly.com
 DOMAIN-SUFFIX,makersuite.google.com
-DOMAIN,alkalicore-pa.clients6.google.com
-DOMAIN-SUFFIX,aistudio.google.com
-DOMAIN-SUFFIX,gemini.google.com
-DOMAIN,jules.google.com
-DOMAIN-SUFFIX,bard.google.com
-DOMAIN,api.github.com
-DOMAIN,apple-relay.apple.com
-DOMAIN,guzzoni.apple.com
+DOMAIN-SUFFIX,meta.ai
+DOMAIN-SUFFIX,notebooklm.google
+DOMAIN-SUFFIX,notebooklm.google.com
+DOMAIN-SUFFIX,oaistatic.com
+DOMAIN-SUFFIX,oaiusercontent.com
+DOMAIN-SUFFIX,openai.com
+DOMAIN-SUFFIX,openart.ai
+DOMAIN-SUFFIX,pay.openai.com
+DOMAIN-SUFFIX,perplexity.ai
+DOMAIN-SUFFIX,pkief.gallerycdn.azure.cn
+DOMAIN-SUFFIX,platform.openai.com
+DOMAIN-SUFFIX,poe.com
+DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com
+DOMAIN-SUFFIX,segment.io
+DOMAIN-SUFFIX,sentry.io
 DOMAIN-SUFFIX,smoot.apple.com
 DOMAIN-SUFFIX,sora.com
-DOMAIN-SUFFIX,groq.com
-DOMAIN-SUFFIX,grok.com
-DOMAIN-SUFFIX,chat.com
-DOMAIN-SUFFIX,poe.com
-DOMAIN-SUFFIX,ai.com
-DOMAIN-SUFFIX,clipdrop.co
-DOMAIN-SUFFIX,perplexity.ai
-DOMAIN,api.jetbrains.ai
-DOMAIN-SUFFIX,openart.ai
-DOMAIN-SUFFIX,jasper.ai
-DOMAIN-SUFFIX,claude.ai
-DOMAIN-SUFFIX,meta.ai
-DOMAIN-SUFFIX,dify.ai
+DOMAIN-SUFFIX,stripe.com
+DOMAIN-SUFFIX,us-central1.run.app
+DOMAIN-SUFFIX,visualstudio.com
+DOMAIN-SUFFIX,vscode-cdn.net
 DOMAIN-SUFFIX,x.ai
-DOMAIN-KEYWORD,openai
+
+# =========================================
+# Keyword Rules
+# =========================================
+DOMAIN-KEYWORD,airwallex
 DOMAIN-KEYWORD,alkalimakersuite-pa.clients6.google.com
-################## EOF ##################
-
-# --- From Perplexity.list ---
-# Perplexity rules
-PROCESS-NAME,superwhisper
-PROCESS-NAME,Perplexity
+DOMAIN-KEYWORD,anthropic
+DOMAIN-KEYWORD,antigravity
+DOMAIN-KEYWORD,antigravity-unleash
+DOMAIN-KEYWORD,claude
+DOMAIN-KEYWORD,facebook
+DOMAIN-KEYWORD,googleapis
+DOMAIN-KEYWORD,googleusercontent
+DOMAIN-KEYWORD,honeycomb
+DOMAIN-KEYWORD,intercom
+DOMAIN-KEYWORD,iproyal
+DOMAIN-KEYWORD,openai
 DOMAIN-KEYWORD,perplexity
-
-# --- From AiClient.list ---
-# AI Client rules
+DOMAIN-KEYWORD,recaptcha
+DOMAIN-KEYWORD,stripe
 DOMAIN-KEYWORD,typingmind
-PROCESS-NAME,BoltAI
-
-
-######
-
-DOMAIN-SUFFIX,cursor.sh
-PROCESS-NAME,*Cursor*
-PROCESS-NAME,*cursor*
-PROCESS-NAME,"/Applications/Cursor.app/Contents/Frameworks/Cursor Helper (Plugin).app/Contents/MacOS/Cursor Helper (Plugin)"
