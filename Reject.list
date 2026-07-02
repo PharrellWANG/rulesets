@@ -1,5 +1,6 @@
 # Reject rules
 DOMAIN,deskmgmt.insta360.cn
+DOMAIN,yyrj-ai-metric.insta360.cn
 PROCESS-NAME,/Applications/Yunshu.app/Contents/MacOS/Yunshu
 PROCESS-NAME,com.eagleyun.sase.helper
 PROCESS-NAME,*YunShu*
