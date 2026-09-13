@@ -27,7 +27,7 @@ DOMAIN-SUFFIX,crashlytics.com
 DOMAIN-SUFFIX,simpleanalyticscdn.com
 DOMAIN-SUFFIX,sentry.io
 DOMAIN-SUFFIX,cnzz.com
-DOMAIN-SUFFIX,ip-api.com
+# DOMAIN-SUFFIX,ip-api.com
 DOMAIN-SUFFIX,winzip.com
 DOMAIN,order.luckydogsoft.com
 DOMAIN,ip6.istatmenus.app
